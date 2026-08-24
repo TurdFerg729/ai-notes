@@ -1,3 +1,3 @@
-# My AI Class Notes - Session B
+# My AI Class Notes - Session A and B
 
 Taking notes on git today.
